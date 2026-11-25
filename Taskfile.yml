@@ -142,6 +142,7 @@ tasks:
   ci:
     desc: The full gate — library AND cli — format, vet, race tests
     cmds:
+      - task: names:check
       - task: fmt:check
       - task: vet
       - task: test:race
@@ -181,3 +182,8 @@ tasks:
     desc: Remove coverage artifacts
     cmds:
       - rm -f cover.out cover.html
+
+  names:check:
+    desc: Fail if a tracked file holds a private name listed (as a sha256 hash) in .github/denyhash.txt
+    cmds:
+      - bash scripts/check-names.sh
