@@ -1,10 +1,12 @@
 {
+  "_hlc": "2026-10-14T08:18:18.582Z/0000/",
   "_table": "memories",
-  "_v": 1,
+  "_v": 2,
   "archived_at": null,
   "body": "Plugin interfaces in plugin.go: Plugin (base, with PluginInfo), Lookuper, CommandRunner, ValueTransformer, SaveGuard, EntryObserver, ExpandObserver. A plugin implements any subset; WithPlugin registers them.",
   "confidence": null,
   "created_at": "2026-10-14T08:18:18.582798000Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "id": "mem_01a1397da7567c319ccc79d42304eacd",
   "kind": "core",
@@ -17,6 +19,7 @@
   "trust_score": 0.5,
   "tx_at": "2026-10-14T08:18:18.582823000Z",
   "updated_at": "2026-10-14T08:18:18.582798000Z",
+  "updated_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "valid_at": null,
   "valid_until": null,
   "validated_by_actor_id": null

@@ -1,11 +1,13 @@
 {
+  "_hlc": "2026-10-14T09:24:21.427Z/0000/",
   "_table": "tasks",
-  "_v": 1,
+  "_v": 2,
   "assigned_to_actor_id": null,
   "body": "Run the code-standards pass, the full gates of both modules and the docs checks once at the end of the batch.",
   "commitment": "accepted",
   "completed_at": "2026-10-14T09:24:21.427309742Z",
   "created_at": "2026-10-14T08:23:35.863504000Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "deferred_until": null,
   "due_at": null,
@@ -19,5 +21,6 @@
   "status": "done",
   "tasklist_id": "tlt_01a139822ae272658b34eda4f307b756",
   "title": "Gates: code standards, full gates, docs checks",
-  "updated_at": "2026-10-14T09:24:21.427310906Z"
+  "updated_at": "2026-10-14T09:24:21.427310906Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

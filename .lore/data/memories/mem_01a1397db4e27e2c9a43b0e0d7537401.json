@@ -1,10 +1,12 @@
 {
+  "_hlc": "2026-10-14T08:18:22.050Z/0000/",
   "_table": "memories",
-  "_v": 1,
+  "_v": 2,
   "archived_at": null,
   "body": "Pitfall: testdata/** and cli/**/testdata/** are marked -text in .gitattributes so git never rewrites fixture bytes; byte-exact round trip is the library's defining invariant. CRLF is currently tested via Go string literals (37 assertions), not fixture files.",
   "confidence": null,
   "created_at": "2026-10-14T08:18:22.050928000Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "id": "mem_01a1397db4e27e2c9a43b0e0d7537401",
   "kind": "procedural",
@@ -17,6 +19,7 @@
   "trust_score": 0.5,
   "tx_at": "2026-10-14T08:18:22.050955000Z",
   "updated_at": "2026-10-14T08:18:22.050928000Z",
+  "updated_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "valid_at": null,
   "valid_until": null,
   "validated_by_actor_id": null

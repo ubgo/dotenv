@@ -1,10 +1,12 @@
 {
+  "_hlc": "2026-10-14T08:18:16.074Z/0000/",
   "_table": "decisions",
-  "_v": 1,
+  "_v": 2,
   "archived_at": null,
   "body": "Before cli/v0.1.2, push ran gh secret set NAME --body - with the value on stdin. gh has no dash-means-stdin rule: a non-empty --body is the literal value, so every pushed secret was stored as the single character dash. The fix drops --body; with --body absent and stdin not a terminal, gh reads stdin and trims only trailing CR/LF. A test runs the real runner against a fake gh on PATH and pins the argv and exact stdin bytes for values with dollar, space-hash, quotes, a lone dash, a flag-like value and trailing newlines; it fails with the old flag. Fixed and released 2026-10-14; users who pushed with 0.1.0 or 0.1.1 were told to re-push.",
   "confidence": null,
   "created_at": "2026-10-14T08:18:16.074513000Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "id": "dec_01a1397d9d8a77dbac5ecbfd927181df",
   "last_validated_at": null,
@@ -16,5 +18,6 @@
   "superseded_by_id": null,
   "title": "v0.1.2 fix: github push sends no --body flag at all (issue #1)",
   "trust_score": 0.5,
-  "updated_at": "2026-10-14T08:18:16.074513000Z"
+  "updated_at": "2026-10-14T08:18:16.074513000Z",
+  "updated_by": "act_afbe7ed1d969752697eebecaac20e9dc"
 }

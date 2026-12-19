@@ -1,11 +1,13 @@
 {
+  "_hlc": "2026-10-14T09:50:01.313Z/0000/",
   "_table": "tasks",
-  "_v": 1,
+  "_v": 2,
   "assigned_to_actor_id": null,
   "body": "Agent: cli-fixes.",
   "commitment": "accepted",
   "completed_at": "2026-10-14T09:50:01.313176895Z",
   "created_at": "2026-10-14T09:30:06.987108959Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "deferred_until": null,
   "due_at": null,
@@ -19,5 +21,6 @@
   "status": "done",
   "tasklist_id": "tlt_01a139822ae272658b34eda4f307b756",
   "title": "Fix CLI bugs 11-18 (stderr, one JSON envelope, plugin hint, version, Fail prefix, gh api user, contract blank line)",
-  "updated_at": "2026-10-14T09:50:01.313177838Z"
+  "updated_at": "2026-10-14T09:50:01.313177838Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }
