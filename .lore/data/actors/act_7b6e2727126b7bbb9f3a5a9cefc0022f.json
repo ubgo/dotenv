@@ -1,14 +1,5 @@
 {
   "_hlc": "2026-11-12T17:05:39.291Z/0000/act_7b6e2727126b7bbb9f3a5a9cefc0022f",
-  "_o": {
-    "git": {
-      "branch": "main",
-      "commit": "31847d420e084635141de4f82aad57cc9c67d9ab",
-      "state": "branch"
-    },
-    "project": "prj_01a1397c42717315be667a3133d26336",
-    "store": "repo"
-  },
   "_table": "actors",
   "_v": 2,
   "_w": {

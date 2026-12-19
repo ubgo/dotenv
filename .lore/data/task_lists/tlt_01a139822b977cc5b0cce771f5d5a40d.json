@@ -1,11 +1,14 @@
 {
+  "_hlc": "2026-10-14T08:23:14.583Z/0000/",
   "_table": "task_lists",
-  "_v": 1,
+  "_v": 2,
   "body": "Open roadmap and spec work from docsi/roadmap.md and docsi/cli (TASKS.md, PLAN.md, specs).",
   "created_at": "2026-10-14T08:23:14.583821000Z",
+  "created_by": "act_00000000000070008000000000000000",
   "id": "tlt_01a139822b977cc5b0cce771f5d5a40d",
   "project_id": "prj_01a1397c42717315be667a3133d26336",
   "status_str": "active",
   "title": "Roadmap",
-  "updated_at": "2026-10-14T08:23:14.583821000Z"
+  "updated_at": "2026-10-14T08:23:14.583821000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

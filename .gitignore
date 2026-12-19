@@ -15,3 +15,8 @@ cover.html
 
 # Python bytecode from scripts/docs
 __pycache__/
+
+# lore
+.lore/lore.db.broken.*
+.lore/lock
+.lore/data/**/.tmp-*

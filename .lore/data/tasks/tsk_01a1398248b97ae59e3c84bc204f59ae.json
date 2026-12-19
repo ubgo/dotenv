@@ -1,11 +1,13 @@
 {
+  "_hlc": "2026-10-14T08:48:53.671Z/0000/",
   "_table": "tasks",
-  "_v": 1,
+  "_v": 2,
   "assigned_to_actor_id": null,
   "body": "Inventory every public doc and every library/CLI feature; build a feature index mapping each feature to its doc.",
   "commitment": "accepted",
   "completed_at": "2026-10-14T08:48:53.671364628Z",
   "created_at": "2026-10-14T08:23:22.041707000Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "deferred_until": null,
   "due_at": null,
@@ -19,5 +21,6 @@
   "status": "done",
   "tasklist_id": "tlt_01a139822ae272658b34eda4f307b756",
   "title": "Batch 1: docs inventory + feature index",
-  "updated_at": "2026-10-14T08:48:53.671366138Z"
+  "updated_at": "2026-10-14T08:48:53.671366138Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }
